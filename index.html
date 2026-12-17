@@ -677,6 +677,169 @@ html.light .chip.suggested {
 .fade-in { animation: fadeIn 0.4s ease; }
 @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
 .openrouter-model-input { font-family: 'Fira Code', monospace; font-size: 0.85rem; }
+
+/* ===== Professional responsive UI ===== */
+:root {
+  --accent: #4f7cff;
+  --accent-dim: rgba(79, 124, 255, 0.14);
+  --accent2: #8b5cf6;
+  --accent3: #f59e0b;
+  --bg-deep: #0b1020;
+  --bg-card: #11182a;
+  --bg-elevated: #172138;
+  --bg-input: #0d1527;
+  --text: #edf2ff;
+  --text-muted: #94a3bf;
+  --border: #263653;
+  --border-focus: rgba(79, 124, 255, 0.34);
+}
+html.light {
+  --accent: #315fd4;
+  --accent-dim: rgba(49, 95, 212, 0.1);
+  --accent2: #6d45c4;
+  --bg-deep: #f5f7fb;
+  --bg-card: #ffffff;
+  --bg-elevated: #f1f4f9;
+  --bg-input: #f8fafc;
+  --text: #162033;
+  --text-muted: #667085;
+  --border: #d8e0ec;
+  --border-focus: rgba(49, 95, 212, 0.24);
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  background: var(--bg-deep);
+  line-height: 1.5;
+}
+body::before {
+  background-image: none;
+  opacity: 0;
+}
+.app-container {
+  width: min(100% - 32px, 1240px);
+  max-width: none;
+  padding: 0 0 48px;
+}
+.header {
+  text-align: left;
+  padding: 36px 0 28px;
+  margin-bottom: 4px;
+  border-bottom: 1px solid var(--border);
+}
+.header h1 {
+  font-family: inherit;
+  font-size: clamp(1.65rem, 3vw, 2.25rem);
+  background: none;
+  -webkit-text-fill-color: initial;
+  color: var(--text);
+  letter-spacing: -0.035em;
+  font-weight: 750;
+  margin-bottom: 8px;
+}
+.header p {
+  max-width: 680px;
+  font-size: 0.95rem;
+  letter-spacing: 0;
+  line-height: 1.55;
+}
+.main-grid {
+  grid-template-columns: minmax(300px, 360px) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+.card, .output-section, .stream-area {
+  border-radius: 14px;
+  box-shadow: 0 8px 28px rgba(3, 8, 20, 0.14);
+}
+.card-header { padding: 16px 18px; }
+.card-header h3, .output-header h3 {
+  font-family: inherit;
+  letter-spacing: 0.08em;
+  font-size: 0.72rem;
+}
+.card-body { padding: 0 18px 20px; }
+label {
+  letter-spacing: 0.055em;
+  font-size: 0.7rem;
+  font-weight: 650;
+}
+select, input[type="text"], input[type="number"], textarea {
+  border-radius: 9px;
+  border-color: var(--border);
+  font-size: 0.92rem;
+  padding: 10px 12px;
+}
+textarea { line-height: 1.5; }
+.row-2 { gap: 14px; }
+.template-grid {
+  grid-template-columns: repeat(auto-fit, minmax(118px, 1fr));
+  max-height: min(420px, 42vh);
+  gap: 9px;
+}
+.tmpl-card {
+  border-width: 1px;
+  border-radius: 9px;
+  padding: 11px 8px;
+}
+.tmpl-card:hover { transform: translateY(-1px); }
+.chip { border-radius: 8px; padding: 6px 10px; }
+.gen-btn {
+  font-family: inherit;
+  font-size: 0.88rem;
+  letter-spacing: 0.08em;
+  border-radius: 9px;
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(79, 124, 255, 0.18);
+}
+.gen-btn:hover { transform: translateY(-1px); box-shadow: 0 10px 24px rgba(79, 124, 255, 0.26); }
+.output-panel { position: sticky; top: 20px; min-width: 0; }
+.output-section { margin-bottom: 14px; }
+.output-header { padding: 13px 16px; }
+.output-body {
+  padding: 16px;
+  font-size: 0.86rem;
+  line-height: 1.72;
+  max-height: min(560px, 62vh);
+}
+.copy-btn { border-radius: 8px; padding: 7px 11px; }
+.empty-state { padding: clamp(48px, 10vw, 100px) 24px; }
+.modal-overlay { padding: clamp(16px, 5vw, 40px); }
+.modal { max-height: min(780px, 88vh); }
+.modal-top, .modal-content { padding-left: clamp(16px, 4vw, 24px); padding-right: clamp(16px, 4vw, 24px); }
+.modal-top h2 { font-family: inherit; font-weight: 700; }
+
+@media (max-width: 900px) {
+  .app-container { width: min(100% - 28px, 760px); }
+  .main-grid { grid-template-columns: 1fr; gap: 18px; }
+  .output-panel { position: static; }
+  .template-grid { max-height: 360px; }
+}
+@media (max-width: 640px) {
+  .app-container { width: min(100% - 24px, 560px); padding-bottom: 28px; }
+  .header { padding: 24px 0 20px; }
+  .header h1 { font-size: 1.55rem; }
+  .header p { font-size: 0.86rem; }
+  .row-2 { grid-template-columns: 1fr; gap: 0; }
+  .card-header { padding: 14px 15px; }
+  .card-body { padding: 0 15px 16px; }
+  .output-header { align-items: flex-start; gap: 10px; }
+  .output-header h3 { line-height: 1.35; }
+  .output-body { max-height: none; overflow: visible; font-size: 0.82rem; }
+  .copy-btn { flex: 0 0 auto; }
+  .history-row-actions { width: 100%; }
+  .history-row-actions .history-action { flex: 1; }
+}
+@media (max-width: 420px) {
+  .app-container { width: calc(100% - 20px); }
+  .header h1 { font-size: 1.35rem; letter-spacing: -0.025em; }
+  select, input[type="text"], input[type="number"], textarea { font-size: 16px; }
+  .gen-btn { padding: 14px 12px; }
+  .output-header { padding: 12px 13px; }
+  .output-body { padding: 14px 13px; }
+}
+
 </style>
 </head>
 <body>
@@ -1022,7 +1185,6 @@ html.light .chip.suggested {
           </div>
           <div class="output-body" id="sliderContent"></div>
         </div>
-<!-- Audio generation providers intentionally omitted: this is a Suno songwriting workspace. -->
       </div>
     </div>
   </div>
