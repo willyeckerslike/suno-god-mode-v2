@@ -19,6 +19,7 @@ Static web app plus Vercel Edge functions that call [OpenRouter](https://openrou
 - Set **`KIE_API_KEY`** (Bearer token from [kie.ai/api-key](https://kie.ai/api-key)). Kie requires a webhook URL on most create calls; the app defaults to **`https://<your-deployment>/api/kie-callback`**. If local `http` dev fails their URL validation, set **`KIE_CALLBACK_URL`** to your **HTTPS** production callback (see `.env.example`).
 - Upload-style actions need a **public HTTPS URL** to your audio file. You can **paste any direct link**, or use **Vercel Blob**: create a **Blob** store (Vercel → Storage), ensure **`BLOB_READ_WRITE_TOKEN`** is set (`vercel env pull` locally), then use **“Upload audio”** on the Kie tabs — the UI fills the URL field with a public blob URL Kie can fetch.
 - Billing and moderation are enforced by Kie; see their docs and pricing.
+- The Kie model selectors default to **Suno V6_1** and include **V6**, **V6_MINI**, **V6_WILD**, and **V6_1_WILD**. V5 and older entries are retained as legacy compatibility options where Kie still accepts them.
 
 ### Udio (optional in-app audio)
 
