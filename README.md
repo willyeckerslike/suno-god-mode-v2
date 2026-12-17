@@ -20,6 +20,8 @@ Static web app plus Vercel Edge functions that call [OpenRouter](https://openrou
 - Upload-style actions need a **public HTTPS URL** to your audio file. You can **paste any direct link**, or use **Vercel Blob**: create a **Blob** store (Vercel → Storage), ensure **`BLOB_READ_WRITE_TOKEN`** is set (`vercel env pull` locally), then use **“Upload audio”** on the Kie tabs — the UI fills the URL field with a public blob URL Kie can fetch.
 - Billing and moderation are enforced by Kie; see their docs and pricing.
 - The Kie model selectors default to **Suno V6_1** and include **V6**, **V6_MINI**, **V6_WILD**, and **V6_1_WILD**. V5 and older entries are retained as legacy compatibility options where Kie still accepts them.
+- For the current Kie task API, set **`KIE_API_MODE=current`**. This uses `/api/v1/jobs/createTask` and `/api/v1/jobs/recordInfo` for supported music operations while preserving the legacy route mode when the variable is unset.
+- V6-family custom generation supports optional target duration (10–360 seconds), variation (0–4), and Max Mode controls. Max Mode may consume additional credits.
 
 ### Udio (optional in-app audio)
 

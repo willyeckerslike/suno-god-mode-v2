@@ -1443,6 +1443,28 @@ html.light .chip.suggested {
                   <label>Persona ID (optional)</label>
                   <input type="text" id="kiePersonaId" placeholder="From Kie persona API" maxlength="80" />
                 </div>
+                <div>
+                  <label>Target duration (seconds, optional)</label>
+                  <input type="number" id="kieDuration" min="10" max="360" step="1" placeholder="Automatic" />
+                </div>
+              </div>
+              <div class="kie-row">
+                <div>
+                  <label>Variation</label>
+                  <select id="kieVariety">
+                    <option value="0">Exact style</option>
+                    <option value="1" selected>Balanced</option>
+                    <option value="2">High variation</option>
+                    <option value="3">Extra variation</option>
+                    <option value="4">Maximum variation</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="udio-browser-row" style="cursor:pointer;margin-top:24px">
+                    <input type="checkbox" id="kieMaxMode" />
+                    <span>Max Mode (uses more credits)</span>
+                  </label>
+                </div>
               </div>
               <div class="kie-actions">
                 <button type="button" class="kie-btn" id="kieGenerateBtn" onclick="startKieGenerate()"><i class="fas fa-circle-play"></i> Send to Kie</button>
@@ -4259,6 +4281,14 @@ function buildKieGeneratePayload() {
   if (typeof sl.styleInf === 'number') payload.styleWeight = sl.styleInf;
   if (typeof sl.weirdness === 'number') payload.weirdnessConstraint = sl.weirdness;
   if (typeof sl.audio === 'number') payload.audioWeight = sl.audio;
+  var durationEl = document.getElementById('kieDuration');
+  var duration = durationEl ? Number(durationEl.value) : NaN;
+  var varietyEl = document.getElementById('kieVariety');
+  var variety = varietyEl ? Number(varietyEl.value) : NaN;
+  var maxModeEl = document.getElementById('kieMaxMode');
+  if (custom && Number.isFinite(duration) && duration >= 10 && duration <= 360) payload.duration = duration;
+  if (custom && Number.isInteger(variety) && variety >= 0 && variety <= 4) payload.variety = variety;
+  if (custom && maxModeEl && maxModeEl.checked) payload.maxMode = true;
   return payload;
 }
 function buildKieUploadCoverPayload() {
