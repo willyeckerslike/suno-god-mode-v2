@@ -1411,19 +1411,7 @@ html.light .chip.suggested {
               <div class="kie-row">
                 <div>
                   <label>Model</label>
-                  <select id="kieModel">
-                    <option value="V4">V4</option>
-                    <option value="V4_5">V4_5</option>
-                    <option value="V4_5PLUS">V4_5PLUS</option>
-                    <option value="V4_5ALL">V4_5ALL</option>
-                    <option value="V5">V5 (legacy)</option>
-                    <option value="V5_5">V5_5 (legacy)</option>
-                    <option value="V6">V6</option>
-                    <option value="V6_MINI">V6_MINI</option>
-                    <option value="V6_WILD">V6_WILD</option>
-                    <option value="V6_1" selected>V6_1</option>
-                    <option value="V6_1_WILD">V6_1_WILD</option>
-                  </select>
+                  <select id="kieModel" class="suno-model-select" data-suno-operation="generate" data-default-model="V6_1"></select>
                 </div>
                 <div>
                   <label>Vocal gender (custom mode)</label>
@@ -1484,19 +1472,7 @@ html.light .chip.suggested {
                 </div>
                 <div>
                   <label>Model</label>
-                  <select id="kieExtendModel">
-                    <option value="V4">V4</option>
-                    <option value="V4_5">V4_5</option>
-                    <option value="V4_5PLUS">V4_5PLUS</option>
-                    <option value="V4_5ALL">V4_5ALL</option>
-                    <option value="V5">V5 (legacy)</option>
-                    <option value="V5_5">V5_5 (legacy)</option>
-                    <option value="V6">V6</option>
-                    <option value="V6_MINI">V6_MINI</option>
-                    <option value="V6_WILD">V6_WILD</option>
-                    <option value="V6_1" selected>V6_1</option>
-                    <option value="V6_1_WILD">V6_1_WILD</option>
-                  </select>
+                  <select id="kieExtendModel" class="suno-model-select" data-suno-operation="extend" data-default-model="V6_1"></select>
                 </div>
               </div>
               <div id="kieExtendCustomFields">
@@ -1622,19 +1598,7 @@ html.light .chip.suggested {
               <div class="kie-row">
                 <div>
                   <label>Model</label>
-                  <select id="kieCoverModel">
-                    <option value="V4">V4</option>
-                    <option value="V4_5">V4_5</option>
-                    <option value="V4_5PLUS">V4_5PLUS</option>
-                    <option value="V4_5ALL">V4_5ALL</option>
-                    <option value="V5">V5 (legacy)</option>
-                    <option value="V5_5">V5_5 (legacy)</option>
-                    <option value="V6">V6</option>
-                    <option value="V6_MINI">V6_MINI</option>
-                    <option value="V6_WILD">V6_WILD</option>
-                    <option value="V6_1" selected>V6_1</option>
-                    <option value="V6_1_WILD">V6_1_WILD</option>
-                  </select>
+                  <select id="kieCoverModel" class="suno-model-select" data-suno-operation="cover" data-default-model="V6_1"></select>
                 </div>
                 <div>
                   <label>Negative tags (optional)</label>
@@ -1680,19 +1644,7 @@ html.light .chip.suggested {
                 </div>
                 <div>
                   <label>Model</label>
-                  <select id="kieUpExtModel">
-                    <option value="V4">V4</option>
-                    <option value="V4_5">V4_5</option>
-                    <option value="V4_5PLUS">V4_5PLUS</option>
-                    <option value="V4_5ALL">V4_5ALL</option>
-                    <option value="V5">V5 (legacy)</option>
-                    <option value="V5_5">V5_5 (legacy)</option>
-                    <option value="V6">V6</option>
-                    <option value="V6_MINI">V6_MINI</option>
-                    <option value="V6_WILD">V6_WILD</option>
-                    <option value="V6_1" selected>V6_1</option>
-                    <option value="V6_1_WILD">V6_1_WILD</option>
-                  </select>
+                  <select id="kieUpExtModel" class="suno-model-select" data-suno-operation="uploadExtend" data-default-model="V6_1"></select>
                 </div>
               </div>
               <div id="kieUpExtCustomFields">
@@ -1758,16 +1710,7 @@ html.light .chip.suggested {
                 </div>
                 <div>
                   <label>Model</label>
-                  <select id="kieInstrModel">
-                    <option value="V4_5PLUS" selected>V4_5PLUS</option>
-                    <option value="V5">V5 (legacy)</option>
-                    <option value="V5_5">V5_5 (legacy)</option>
-                    <option value="V6">V6</option>
-                    <option value="V6_MINI">V6_MINI</option>
-                    <option value="V6_WILD">V6_WILD</option>
-                    <option value="V6_1" selected>V6_1</option>
-                    <option value="V6_1_WILD">V6_1_WILD</option>
-                  </select>
+                  <select id="kieInstrModel" class="suno-model-select" data-suno-operation="instrumental" data-default-model="V6_1"></select>
                 </div>
               </div>
               <div class="kie-row">
@@ -1801,16 +1744,7 @@ html.light .chip.suggested {
               <div class="kie-row">
                 <div>
                   <label>Model</label>
-                  <select id="kieVoxModel">
-                    <option value="V4_5PLUS" selected>V4_5PLUS</option>
-                    <option value="V5">V5 (legacy)</option>
-                    <option value="V5_5">V5_5 (legacy)</option>
-                    <option value="V6">V6</option>
-                    <option value="V6_MINI">V6_MINI</option>
-                    <option value="V6_WILD">V6_WILD</option>
-                    <option value="V6_1" selected>V6_1</option>
-                    <option value="V6_1_WILD">V6_1_WILD</option>
-                  </select>
+                  <select id="kieVoxModel" class="suno-model-select" data-suno-operation="vocals" data-default-model="V6_1"></select>
                 </div>
                 <div>
                   <label>Vocal gender</label>
@@ -2338,6 +2272,115 @@ const TOPIC_NARRATIVES = [
   { name: 'Altered Reality', categories: ['Dark & Existential', 'Nostalgia & Memory', 'Faith & Spirituality'] },
   { name: 'Transcendence Quest', categories: ['Faith & Spirituality', 'Celebration', 'Flex & Confidence'] }
 ];
+/* Central Suno model catalog. Add future model versions here only. */
+const SUNO_MODELS = [
+  {
+    id: 'V6_1',
+    label: 'V6.1',
+    current: true,
+    limits: { style: 1000, prompt: 5000, title: 80 },
+    capabilities: { generate: true, extend: true, cover: true, uploadExtend: true, instrumental: true, vocals: true }
+  },
+  {
+    id: 'V6_1_WILD',
+    label: 'V6.1 Wild',
+    limits: { style: 1000, prompt: 5000, title: 80 },
+    capabilities: { generate: true, extend: true, cover: true, uploadExtend: true, instrumental: true, vocals: true }
+  },
+  {
+    id: 'V6',
+    label: 'V6',
+    limits: { style: 1000, prompt: 5000, title: 80 },
+    capabilities: { generate: true, extend: true, cover: true, uploadExtend: true, instrumental: true, vocals: true }
+  },
+  {
+    id: 'V6_MINI',
+    label: 'V6 Mini',
+    limits: { style: 1000, prompt: 5000, title: 80 },
+    capabilities: { generate: true, extend: true, cover: true, uploadExtend: true, instrumental: true, vocals: true }
+  },
+  {
+    id: 'V6_WILD',
+    label: 'V6 Wild',
+    limits: { style: 1000, prompt: 5000, title: 80 },
+    capabilities: { generate: true, extend: true, cover: true, uploadExtend: true, instrumental: true, vocals: true }
+  },
+  {
+    id: 'V4',
+    label: 'V4 (legacy)',
+    legacy: true,
+    limits: { style: 200, prompt: 3000, title: 80 },
+    capabilities: { generate: true, extend: true, cover: true, uploadExtend: true, instrumental: true, vocals: true }
+  },
+  {
+    id: 'V4_5',
+    label: 'V4.5 (legacy)',
+    legacy: true,
+    limits: { style: 1000, prompt: 5000, title: 80 },
+    capabilities: { generate: true, extend: true, cover: true, uploadExtend: true, instrumental: true, vocals: true }
+  },
+  {
+    id: 'V4_5PLUS',
+    label: 'V4.5+ (legacy)',
+    legacy: true,
+    limits: { style: 1000, prompt: 5000, title: 80 },
+    capabilities: { generate: true, extend: true, cover: true, uploadExtend: true, instrumental: true, vocals: true }
+  },
+  {
+    id: 'V4_5ALL',
+    label: 'V4.5 All (legacy)',
+    legacy: true,
+    limits: { style: 1000, prompt: 5000, title: 80 },
+    capabilities: { generate: true, extend: true, cover: true, uploadExtend: true, instrumental: true, vocals: true }
+  },
+  {
+    id: 'V5_5',
+    label: 'V5.5 (legacy)',
+    legacy: true,
+    limits: { style: 1000, prompt: 5000, title: 80 },
+    capabilities: { generate: true, extend: true, cover: true, uploadExtend: true, instrumental: true, vocals: true }
+  },
+  {
+    id: 'V5',
+    label: 'V5 (legacy)',
+    legacy: true,
+    limits: { style: 1000, prompt: 5000, title: 80 },
+    capabilities: { generate: true, extend: true, cover: true, uploadExtend: true, instrumental: true, vocals: true }
+  }
+];
+
+function getSunoModel(modelId) {
+  return SUNO_MODELS.find(function (model) { return model.id === modelId; }) || SUNO_MODELS[0];
+}
+
+function populateSunoModelSelect(select) {
+  var operation = select.dataset.sunoOperation;
+  var defaultModel = select.dataset.defaultModel || 'V6_1';
+  var availableModels = SUNO_MODELS.filter(function (model) {
+    return !operation || !model.capabilities || model.capabilities[operation] !== false;
+  });
+
+  select.innerHTML = '';
+  availableModels.forEach(function (model) {
+    var option = document.createElement('option');
+    option.value = model.id;
+    option.textContent = model.label;
+    if (model.legacy) option.dataset.legacy = 'true';
+    option.selected = model.id === defaultModel;
+    select.appendChild(option);
+  });
+
+  if (!availableModels.some(function (model) { return model.id === defaultModel; }) && availableModels.length) {
+    select.value = availableModels[0].id;
+  }
+}
+
+function populateAllSunoModelSelects() {
+  document.querySelectorAll('.suno-model-select').forEach(populateSunoModelSelect);
+}
+
+window.addEventListener('DOMContentLoaded', populateAllSunoModelSelects);
+
 const SUNO_RULES = `You are an expert Suno AI song creator AND a music encyclopedia who deeply understands the sonic identity of every genre and subgenre. Generate a complete song with a creative title.
 CRITICAL FORMAT RULES:
 - (adlibs) in parentheses are sung ad-libs — place them naturally throughout verses and choruses
@@ -4173,9 +4216,9 @@ function kieToggleUpExtCustom() {
   if (cf) cf.style.display = c && c.checked ? 'block' : 'none';
   if (sw) sw.style.display = c && c.checked ? 'none' : 'block';
 }
-function kieLimitsFor(model) {
-  if (model === 'V4') return { style: 200, prompt: 3000, title: 80 };
-  return { style: 1000, prompt: 5000, title: 80 };
+function kieLimitsFor(modelId) {
+  var model = getSunoModel(modelId);
+  return model.limits || { style: 1000, prompt: 5000, title: 80 };
 }
 function kieExtendTitleLimit(model) {
   if (model === 'V4' || model === 'V4_5ALL') return 80;
